@@ -37,3 +37,11 @@ Score: 0 / 0
 - [ ] Checked at 375px, 768px and 1440px, no horizontal scroll
 - [ ] No `any`, no `console.log`
 - [ ] No commented-out code, unused files or `node_modules`
+
+## Additional checks agreed by the team
+
+<!-- Add checks agreed by the team. Nothing to add: write "N/A" -->
+
+## Notes for the reviewer
+
+<!-- Questions, known issues, what to look at first. Nothing to add: write "N/A" -->
