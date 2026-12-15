@@ -24,9 +24,11 @@ Open http://localhost:4200 in your browser.
 
 ## Available scripts
 
-| Script          | Description                              |
-| --------------- | ---------------------------------------- |
-| `npm start`     | Run the development server               |
-| `npm run build` | Build the project for production         |
-| `npm run watch` | Rebuild in development mode on changes   |
-| `npm test`      | Run unit tests                           |
+| Script             | Description                            |
+| ------------------ | -------------------------------------- |
+| `npm start`        | Run the development server             |
+| `npm run build`    | Build the project for production       |
+| `npm run watch`    | Rebuild in development mode on changes |
+| `npm test`         | Run unit tests                         |
+| `npm run lint`     | Check the code with ESLint             |
+| `npm run lint:fix` | Fix ESLint issues automatically        |
