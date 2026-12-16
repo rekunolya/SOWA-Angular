@@ -32,3 +32,5 @@ Open http://localhost:4200 in your browser.
 | `npm test`         | Run unit tests                         |
 | `npm run lint`     | Check the code with ESLint             |
 | `npm run lint:fix` | Fix ESLint issues automatically        |
+| `npm run format` | Format the code with Prettier |
+| `npm run format:check` | Check formatting without changing files |
