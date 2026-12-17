@@ -1,0 +1,72 @@
+:root {
+  // Typography
+  --font-family-base: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-family-code: Consolas, Menlo, monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-base: 1.5;
+
+  // Colors: palette
+  --palette-forest: #25352b;
+  --palette-sage: #788d76;
+  --palette-moss: #b3bf9e;
+  --palette-honey: #e1ae65;
+  --palette-ivory: #f3eee6;
+
+  // Colors: backgrounds and borders
+  --color-bg: #1e2923;
+  --color-surface: var(--palette-forest);
+  --color-surface-raised: #2f3e35;
+  --color-surface-active: #3e5241;
+  --color-border: #56655a;
+  --color-track: #404e45;
+
+  // Colors: text
+  --color-text: var(--palette-ivory);
+  --color-text-secondary: #c8ccc6;
+  --color-text-muted: #a3afa3;
+  --color-text-on-accent: #1e2923;
+
+  // Colors: brand and accent
+  --color-brand: var(--palette-moss);
+  --color-accent: var(--palette-honey);
+  --color-primary: var(--palette-moss);
+  --color-primary-hover: #c5d0b1;
+  --color-primary-active: #9fac89;
+  --color-link: #bcd5b0;
+  --color-focus: var(--palette-honey);
+  --color-decorative: var(--palette-sage);
+
+  // Colors: semantic states
+  --color-success: #a9e4b3;
+  --color-warning: #efc171;
+  --color-danger: #f09a9b;
+  --color-info: #8fc0e0;
+
+  // Spacing
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+
+  // Border radii
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-full: 999px;
+
+  // Transitions
+  --transition-fast: 150ms ease;
+}
