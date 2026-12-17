@@ -29,7 +29,8 @@ Open http://localhost:4200 in your browser.
 | `npm start`            | Run the development server              |
 | `npm run build`        | Build the project for production        |
 | `npm run watch`        | Rebuild in development mode on changes  |
-| `npm test`             | Run unit tests                          |
+| `npm test`             | Run unit tests in watch mode            |
+| `npm run test:ci`      | Run unit tests once                     |
 | `npm run lint`         | Check the code with ESLint              |
 | `npm run lint:fix`     | Fix ESLint issues automatically         |
 | `npm run format`       | Format the code with Prettier           |
