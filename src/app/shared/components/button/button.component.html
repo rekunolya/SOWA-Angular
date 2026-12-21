@@ -1,0 +1,23 @@
+<button
+  class="button"
+  [class]="'button--' + variant() + ' button--' + size()"
+  [class.button--full-width]="fullWidth()"
+  [class.button--disabled]="disabled()"
+  [class.button--loading]="loading()"
+  [attr.type]="type()"
+  [disabled]="disabled() || loading()"
+  [attr.aria-busy]="loading() ? 'true' : null"
+  (click)="handleClick($event)"
+>
+  @if (loading()) {
+    <span class="button__spinner" aria-hidden="true"></span>
+  } @else {
+    <ng-content select="[button-leading]" />
+  }
+
+  <span class="button__label">
+    <ng-content />
+  </span>
+
+  <ng-content select="[button-trailing]" />
+</button>
