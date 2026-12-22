@@ -1,0 +1,25 @@
+<div class="header-actions">
+  <button
+    class="header-actions__button"
+    type="button"
+    [attr.aria-label]="darkTheme() ? 'Switch to light theme' : 'Switch to dark theme'"
+    [attr.aria-pressed]="darkTheme()"
+    (click)="themeToggle.emit()"
+  >
+    <svg
+      class="header-actions__icon"
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z" />
+    </svg>
+  </button>
+</div>
