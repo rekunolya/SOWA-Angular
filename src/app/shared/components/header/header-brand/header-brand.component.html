@@ -1,0 +1,15 @@
+<div class="header-brand">
+  <img class="header-brand__logo header-brand__logo--dark" [src]="logoUrl()" alt="" />
+  <img class="header-brand__logo header-brand__logo--light" [src]="lightLogoUrl()" alt="" />
+
+  <div class="header-brand__text">
+    <span class="header-brand__name">
+      {{ name() }}
+    </span>
+    @if (tagline()) {
+      <span class="header-brand__tagline">
+        {{ tagline() }}
+      </span>
+    }
+  </div>
+</div>
