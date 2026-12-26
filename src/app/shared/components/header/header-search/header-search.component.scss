@@ -1,0 +1,51 @@
+:host {
+  display: block;
+  width: 100%;
+  max-width: 30rem;
+  min-width: 0;
+}
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface-raised);
+
+  &:hover {
+    border-color: var(--color-primary);
+  }
+
+  &:focus-within {
+    border-color: var(--color-focus);
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  &__icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--color-text-muted);
+  }
+
+  &__input {
+    flex: 1;
+    width: 100%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: var(--color-text);
+    font-size: var(--font-size-md);
+
+    &::placeholder {
+      color: var(--color-text-muted);
+      font-size: var(--font-size-md);
+    }
+
+    &::-webkit-search-cancel-button {
+      cursor: pointer;
+    }
+  }
+}
