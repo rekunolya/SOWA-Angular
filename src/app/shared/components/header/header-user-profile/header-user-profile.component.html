@@ -1,0 +1,27 @@
+<button
+  type="button"
+  class="header-profile"
+  [attr.aria-label]="'Open profile menu for ' + user().displayName + ', ' + user().role"
+  (click)="profileMenuToggle.emit()"
+>
+  @if (avatar(); as url) {
+    <img class="header-profile__avatar" [src]="url" [alt]="" (error)="avatar.set(null)" />
+  } @else {
+    <span class="header-profile__avatar" aria-hidden="true">{{ initials() }}</span>
+  }
+
+  <span class="header-profile__text">
+    <strong>{{ user().displayName }}</strong>
+    <small>{{ user().role }}</small>
+  </span>
+
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+    <path
+      d="m3 6 5 5 5-5"
+      stroke="currentColor"
+      stroke-width="1.6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+</button>
