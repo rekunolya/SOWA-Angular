@@ -3,7 +3,7 @@
 :host {
   display: inline-flex;
   min-width: 0;
-  max-width: 16 rem;
+  max-width: 16rem;
 }
 
 .header-profile {
@@ -48,6 +48,7 @@
     width: 2.5rem;
     height: 2.5rem;
     border-radius: var(--radius-full);
+    object-fit: cover;
     background-color: var(--color-primary);
     color: var(--color-text-on-accent);
 
