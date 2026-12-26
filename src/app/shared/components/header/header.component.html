@@ -1,0 +1,14 @@
+<header class="app-header">
+  <app-header-brand />
+
+  <app-header-search placeholder="Search courses..." [query]="searchQuery()" />
+
+  <div class="app-header__actions">
+    <app-header-actions [darkTheme]="darkTheme()" (themeToggle)="toggleTheme()" />
+
+    <app-header-user-profile
+      [user]="currentUser()"
+      (profileMenuToggle)="profileMenuToggle.emit()"
+    />
+  </div>
+</header>
