@@ -9,13 +9,13 @@ import { NavItem } from '../../../../core/models/nav-item.model';
   templateUrl: './sidebar-nav-item.component.html',
 })
 export class SidebarNavItemComponent {
-  public item = input.required<NavItem>();
-  public active = input<boolean>(false);
-  public activeChildId = input<string>('');
+  public readonly item = input.required<NavItem>();
+  public readonly active = input<boolean>(false);
+  public readonly activeChildId = input<string>('');
 
-  public itemSelected = output<string>();
+  public readonly itemSelected = output<string>();
 
-  protected expanded = signal(false);
+  protected readonly expanded = signal(false);
 
   protected toggle(): void {
     this.expanded.update((expanded) => !expanded);
