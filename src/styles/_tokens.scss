@@ -68,6 +68,20 @@
   --radius-md: 0.75rem;
   --radius-full: 999px;
 
+  // Sizes
+  --size-icon: 1.5rem;
+  --size-control-sm: 2rem;
+  --size-control-md: 2.5rem;
+  --size-control-lg: 2.75rem;
+  --size-sidebar: 17.5rem;
+  --size-search-max: 30rem;
+  --size-profile-max: 16rem;
+
+  // Focus ring
+  --focus-ring: 2px solid var(--color-focus);
+  --focus-ring-offset: 2px;
+
   // Transitions
   --transition-fast: 150ms ease;
+  --duration-spin: 700ms;
 }

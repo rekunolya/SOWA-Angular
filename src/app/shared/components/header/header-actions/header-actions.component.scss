@@ -12,8 +12,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 2.5rem;
-    height: 2.5rem;
+    width: var(--size-control-md);
+    height: var(--size-control-md);
     padding: var(--space-sm);
     background-color: transparent;
     border: none;
