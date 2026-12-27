@@ -5,12 +5,10 @@
 }
 
 .sidebar-toggle {
-  position: fixed;
-  top: var(--space-sm);
-  left: var(--space-sm);
-  z-index: 20;
+  display: block;
   width: 44px;
   height: 44px;
+  margin: var(--space-sm) var(--space-md);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
   background-color: var(--color-surface);
@@ -26,42 +24,28 @@
 
 .sidebar {
   display: none;
-  position: fixed;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 10;
   flex-direction: column;
   justify-content: space-between;
   gap: var(--space-lg);
   width: 280px;
   max-width: 100%;
-  padding: 68px var(--space-md) var(--space-md);
-  border-right: 1px solid var(--color-border);
+  padding: var(--space-sm) var(--space-md) var(--space-md);
   background-color: var(--color-bg);
-  overflow-y: auto;
 
   &--open {
     display: flex;
   }
 }
 
-@include bp.from(bp.$tablet) {
-  .sidebar-toggle {
-    top: 18px;
-  }
-}
-
-@include bp.from(bp.$laptop) {
+@include bp.from(bp.$tablet + 1px) {
   .sidebar-toggle {
     display: none;
   }
 
   .sidebar {
     display: flex;
-    position: static;
-    width: auto;
     height: 100%;
     padding-top: var(--space-md);
+    border-right: 1px solid var(--color-border);
   }
 }

@@ -1,1 +1,6 @@
-<p>app-layout works!</p>
+<app-header />
+<app-sidebar />
+<main class="layout__main">
+  <router-outlet />
+</main>
+<app-footer [teamMembers]="teamMembers" />
