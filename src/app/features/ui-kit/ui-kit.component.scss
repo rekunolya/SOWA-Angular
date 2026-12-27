@@ -1,0 +1,105 @@
+@use 'breakpoints' as bp;
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.ui-kit {
+  &__title,
+  &__subtitle,
+  &__label,
+  &__card-title,
+  &__text,
+  &__author {
+    margin: 0;
+  }
+
+  &__title {
+    font-size: var(--font-size-xl);
+    line-height: var(--line-height-tight);
+  }
+
+  &__subtitle {
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-tight);
+  }
+
+  &__label {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+  }
+
+  &__card-title {
+    font-size: var(--font-size-md);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  &__text {
+    color: var(--color-text-secondary);
+  }
+
+  &__author {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm);
+  }
+
+  &__cards {
+    display: grid;
+    gap: var(--space-md);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    @include bp.from(bp.$laptop) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include bp.from(bp.$desktop) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+
+    // Keeps the last element (buttons) at the bottom of the card
+    > :last-child {
+      margin-top: auto;
+    }
+  }
+
+  &__progress {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    font-size: var(--font-size-sm);
+  }
+
+  &__progress-bar {
+    flex: 1;
+    min-width: 0;
+    accent-color: var(--color-success);
+  }
+}

@@ -1,0 +1,42 @@
+@use 'breakpoints' as bp;
+
+:host {
+  display: block;
+  min-width: 0;
+}
+
+.app-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-sm);
+
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--color-border);
+
+  app-header-search {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+
+  &__actions {
+    grid-area: 1 / 2;
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+  }
+
+  @include bp.from(bp.$tablet) {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+
+    app-header-search {
+      grid-column: 2;
+    }
+
+    &__actions {
+      grid-column: 3;
+    }
+  }
+}

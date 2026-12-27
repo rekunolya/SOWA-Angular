@@ -1,0 +1,93 @@
+<h2 class="ui-kit__title">UI Kit</h2>
+<p class="ui-kit__text">
+  Sprint 1 components. The header, sidebar and footer are shown around this page.
+</p>
+
+<section class="ui-kit__section" aria-labelledby="ui-kit-buttons">
+  <h3 id="ui-kit-buttons" class="ui-kit__subtitle">Buttons</h3>
+
+  <h4 class="ui-kit__label">Variants</h4>
+  <div class="ui-kit__row">
+    @for (variant of variants; track variant) {
+      <app-button [variant]="variant">{{ variant }}</app-button>
+    }
+  </div>
+
+  <h4 class="ui-kit__label">Sizes</h4>
+  <div class="ui-kit__row">
+    @for (size of sizes; track size) {
+      <app-button [size]="size">Size {{ size }}</app-button>
+    }
+  </div>
+
+  <h4 class="ui-kit__label">States</h4>
+  <div class="ui-kit__row">
+    <app-button>Default</app-button>
+    <app-button [disabled]="true">Disabled</app-button>
+    <app-button [loading]="true">Loading</app-button>
+  </div>
+
+  <h4 class="ui-kit__label">Icons and full width</h4>
+  <div class="ui-kit__row">
+    <app-button variant="secondary">
+      <span button-leading aria-hidden="true">←</span>
+      Previous lesson
+    </app-button>
+    <app-button>
+      Next lesson
+      <span button-trailing aria-hidden="true">→</span>
+    </app-button>
+  </div>
+  <app-button [fullWidth]="true">Submit quiz</app-button>
+</section>
+
+<section class="ui-kit__section" aria-labelledby="ui-kit-courses">
+  <h3 id="ui-kit-courses" class="ui-kit__subtitle">Continue learning</h3>
+
+  <ul class="ui-kit__cards">
+    @for (course of courses; track course.id) {
+      <li class="ui-kit__card">
+        <h4 class="ui-kit__card-title">{{ course.title }}</h4>
+        <p class="ui-kit__text">{{ course.description }}</p>
+        <div class="ui-kit__progress">
+          <progress
+            class="ui-kit__progress-bar"
+            max="100"
+            [value]="course.progress"
+            [attr.aria-label]="course.title + ' progress'"
+          ></progress>
+          <span>{{ course.progress }}%</span>
+        </div>
+        <app-button
+          size="sm"
+          [fullWidth]="true"
+          [ariaLabel]="(course.progress > 0 ? 'Continue' : 'Start course') + ' ' + course.title"
+        >
+          {{ course.progress > 0 ? 'Continue' : 'Start course' }}
+        </app-button>
+      </li>
+    }
+  </ul>
+</section>
+
+<section class="ui-kit__section" aria-labelledby="ui-kit-tasks">
+  <h3 id="ui-kit-tasks" class="ui-kit__subtitle">Community tasks</h3>
+
+  <ul class="ui-kit__cards">
+    @for (task of tasks; track task.id) {
+      <li class="ui-kit__card">
+        <h4 class="ui-kit__card-title">{{ task.title }}</h4>
+        <p class="ui-kit__text">{{ task.description }}</p>
+        <p class="ui-kit__author">Author: {{ task.author }}</p>
+        <div class="ui-kit__row">
+          <app-button size="sm" variant="success" [ariaLabel]="'Approve ' + task.title">
+            Approve
+          </app-button>
+          <app-button size="sm" variant="danger" [ariaLabel]="'Reject ' + task.title">
+            Reject
+          </app-button>
+        </div>
+      </li>
+    }
+  </ul>
+</section>

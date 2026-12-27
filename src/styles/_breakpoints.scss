@@ -1,0 +1,16 @@
+$tablet: 768px;
+$laptop: 1024px;
+$desktop: 1440px;
+
+@mixin below($breakpoint) {
+  @media (max-width: ($breakpoint - 1px)) {
+    @content;
+  }
+}
+
+// Mobile first: styles apply from the given width and up
+@mixin from($breakpoint) {
+  @media (min-width: $breakpoint) {
+    @content;
+  }
+}

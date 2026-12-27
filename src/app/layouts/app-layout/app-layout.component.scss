@@ -1,0 +1,56 @@
+@use 'breakpoints' as bp;
+
+:host {
+  display: grid;
+  grid-template-areas:
+    'header'
+    'sidebar'
+    'content';
+  grid-template-rows: auto auto 1fr;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+app-header {
+  grid-area: header;
+}
+
+app-sidebar {
+  grid-area: sidebar;
+}
+
+.layout__content {
+  grid-area: content;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout__main {
+  flex: 1 0 auto;
+  padding: var(--space-md);
+}
+
+@include bp.from(bp.$tablet + 1px) {
+  :host {
+    grid-template-areas:
+      'header header'
+      'sidebar content';
+    grid-template-rows: auto 1fr;
+    grid-template-columns: var(--size-sidebar) minmax(0, 1fr);
+  }
+
+  .layout__main {
+    padding: var(--space-lg);
+  }
+}
+
+@include bp.from(bp.$desktop) {
+  :host {
+    height: 100vh;
+  }
+
+  .layout__content {
+    min-height: 0;
+    overflow-y: auto;
+  }
+}

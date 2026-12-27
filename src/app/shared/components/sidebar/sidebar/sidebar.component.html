@@ -1,0 +1,19 @@
+<button
+  #toggleButton
+  type="button"
+  class="sidebar-toggle"
+  aria-controls="app-sidebar-panel"
+  [attr.aria-expanded]="isOpen()"
+  [attr.aria-label]="isOpen() ? 'Close menu' : 'Open menu'"
+  (click)="toggleMenu()"
+>
+  {{ isOpen() ? '✕' : '☰' }}
+</button>
+<aside id="app-sidebar-panel" class="sidebar" [class.sidebar--open]="isOpen()">
+  <app-sidebar-nav
+    [items]="navItems"
+    [activeItem]="activeItem()"
+    (activeItemChange)="selectItem($event)"
+  />
+  <app-sidebar-motivational-card />
+</aside>
