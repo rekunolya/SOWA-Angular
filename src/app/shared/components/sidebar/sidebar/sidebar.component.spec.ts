@@ -133,7 +133,9 @@ describe('SidebarComponent', () => {
       const focusSpy = vi.spyOn(getToggle(), 'focus');
       getToggle().click();
 
-      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+      getNavButton('Quizzes').dispatchEvent(
+        new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }),
+      );
       fixture.detectChanges();
 
       expectMenuOpen(false);
