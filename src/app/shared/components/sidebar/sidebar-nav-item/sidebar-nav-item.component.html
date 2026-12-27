@@ -1,0 +1,46 @@
+@if (item().children?.length) {
+  <button
+    type="button"
+    class="sidebar-nav-item"
+    [class.sidebar-nav-item--has-active-child]="hasActiveChild()"
+    [attr.aria-expanded]="expanded()"
+    [attr.aria-label]="item().label"
+    (click)="toggle()"
+  >
+    <app-icon [name]="item().icon" />
+    <span class="sidebar-nav-item__label">{{ item().label }}</span>
+    <span class="sidebar-nav-item__arrow" aria-hidden="true">
+      {{ expanded() ? '⌄' : '›' }}
+    </span>
+  </button>
+
+  @if (expanded()) {
+    <ul class="sidebar-nav-subitems">
+      @for (child of item().children; track child.id) {
+        <li>
+          <button
+            type="button"
+            class="sidebar-nav-subitem"
+            [class.sidebar-nav-subitem--active]="activeChildId() === child.id"
+            [attr.aria-current]="activeChildId() === child.id ? 'page' : null"
+            (click)="itemSelected.emit(child.id)"
+          >
+            {{ child.label }}
+          </button>
+        </li>
+      }
+    </ul>
+  }
+} @else {
+  <button
+    type="button"
+    class="sidebar-nav-item"
+    [class.sidebar-nav-item--active]="active()"
+    [attr.aria-current]="active() ? 'page' : null"
+    [attr.aria-label]="item().label"
+    (click)="itemSelected.emit(item().id)"
+  >
+    <app-icon [name]="item().icon" />
+    <span class="sidebar-nav-item__label">{{ item().label }}</span>
+  </button>
+}
