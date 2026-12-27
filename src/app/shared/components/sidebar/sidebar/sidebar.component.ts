@@ -10,7 +10,7 @@ import { NAV_ITEMS } from '../../../mocks/nav-items.mock';
   styleUrl: './sidebar.component.scss',
   templateUrl: './sidebar.component.html',
   host: {
-    '(document:keydown.escape)': 'closeMenu()',
+    '(keydown.escape)': 'closeMenu()',
   },
 })
 export class SidebarComponent {
