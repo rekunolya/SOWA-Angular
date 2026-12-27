@@ -7,7 +7,7 @@
 .footer {
   display: grid;
   grid-template-columns: auto auto;
-  justify-content: space-between;
+  justify-content: space-around;
   gap: var(--space-md) var(--space-lg);
   padding: var(--space-md) var(--space-xl);
   border-top: 1px solid var(--color-border);

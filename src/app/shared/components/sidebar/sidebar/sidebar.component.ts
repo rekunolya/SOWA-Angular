@@ -14,10 +14,10 @@ import { NAV_ITEMS } from '../../../mocks/nav-items.mock';
   },
 })
 export class SidebarComponent {
-  protected activeItem = signal('dashboard');
+  readonly activeItem = signal('dashboard');
   protected navItems: NavItem[] = NAV_ITEMS;
 
-  protected isOpen = signal(false);
+  readonly isOpen = signal(false);
 
   private toggleButton = viewChild.required<ElementRef<HTMLButtonElement>>('toggleButton');
 

@@ -9,8 +9,8 @@ import { NavItem } from '../../../../core/models/nav-item.model';
   templateUrl: './sidebar-nav.component.html',
 })
 export class SidebarNavComponent {
-  public items = input.required<NavItem[]>();
-  public activeItem = input<string>('');
+  readonly items = input.required<NavItem[]>();
+  readonly activeItem = input<string>('');
 
-  public activeItemChange = output<string>();
+  readonly activeItemChange = output<string>();
 }

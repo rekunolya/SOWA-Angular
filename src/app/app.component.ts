@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { HeaderComponent } from './shared/components/header/header.component';
+import { AppLayoutComponent } from './layouts/app-layout/app-layout.component';
 
 @Component({
-  imports: [RouterOutlet, HeaderComponent],
+  imports: [RouterOutlet, AppLayoutComponent],
   selector: 'app-root',
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
