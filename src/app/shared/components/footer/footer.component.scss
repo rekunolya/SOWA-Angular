@@ -65,7 +65,7 @@
   }
 }
 
-@media (max-width: (bp.$tablet - 1px)) {
+@include bp.below(bp.$tablet) {
   .footer {
     padding: var(--space-md);
   }

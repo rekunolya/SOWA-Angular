@@ -36,7 +36,7 @@ app-sidebar {
       'header header'
       'sidebar content';
     grid-template-rows: auto 1fr;
-    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-columns: var(--size-sidebar) minmax(0, 1fr);
   }
 
   .layout__main {

@@ -6,8 +6,8 @@
 
 .sidebar-toggle {
   display: block;
-  width: 44px;
-  height: 44px;
+  width: var(--size-control-lg);
+  height: var(--size-control-lg);
   margin: var(--space-sm) var(--space-md);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
@@ -27,7 +27,7 @@
   flex-direction: column;
   justify-content: space-between;
   gap: var(--space-lg);
-  width: 280px;
+  width: var(--size-sidebar);
   max-width: 100%;
   padding: var(--space-sm) var(--space-md) var(--space-md);
   background-color: var(--color-bg);
