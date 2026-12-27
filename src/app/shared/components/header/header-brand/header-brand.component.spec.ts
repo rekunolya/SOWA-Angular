@@ -21,10 +21,10 @@ describe('HeaderBrandComponent', () => {
 
     expect(component).toBeTruthy();
     expect(component.name()).toBe('SOWA');
-    expect(component.tagline()).toBe('Angular Learn');
+    expect(component.tagline()).toBe('Angular Quest');
     expect(component.logoUrl()).toBe('assets/sowa-icon-dark-512.png');
     expect(root.querySelector('.header-brand__name')?.textContent?.trim()).toBe('SOWA');
-    expect(root.querySelector('.header-brand__tagline')?.textContent?.trim()).toBe('Angular Learn');
+    expect(root.querySelector('.header-brand__tagline')?.textContent?.trim()).toBe('Angular Quest');
     expect(logo.getAttribute('src')).toBe('assets/sowa-icon-dark-512.png');
     expect(logo.getAttribute('alt')).toBe('');
   });

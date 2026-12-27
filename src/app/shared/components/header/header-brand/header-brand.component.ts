@@ -10,5 +10,5 @@ export class HeaderBrandComponent {
   readonly name = input<string>('SOWA');
   readonly logoUrl = input<string>('assets/sowa-icon-dark-512.png');
   readonly lightLogoUrl = input<string>('assets/sowa-icon-light-512.png');
-  readonly tagline = input<string>('Angular Learn');
+  readonly tagline = input<string>('Angular Quest');
 }

@@ -8,9 +8,9 @@ import { ButtonComponent } from '../../button/button.component';
   templateUrl: './sidebar-motivational-card.component.html',
 })
 export class SidebarMotivationalCardComponent {
-  public title = input<string>('Master Angular');
-  public text = input<string>('Small steps every day lead to big results');
-  public buttonLabel = input<string>('Continue learning');
+  readonly title = input<string>('Master Angular');
+  readonly text = input<string>('Small steps every day lead to big results');
+  readonly buttonLabel = input<string>('Continue learning');
 
-  public action = output<void>();
+  readonly action = output<void>();
 }
