@@ -2,9 +2,4 @@
 
 :host {
   display: block;
-  padding: var(--space-md);
-
-  @include bp.from(bp.$tablet) {
-    padding: var(--space-xl);
-  }
 }
