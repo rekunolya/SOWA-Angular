@@ -5,6 +5,7 @@
   [class.button--disabled]="disabled()"
   [class.button--loading]="loading()"
   [attr.type]="type()"
+  [attr.aria-label]="ariaLabel()"
   [disabled]="disabled() || loading()"
   [attr.aria-busy]="loading() ? 'true' : null"
   (click)="handleClick($event)"

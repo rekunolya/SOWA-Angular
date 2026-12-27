@@ -58,7 +58,11 @@
           ></progress>
           <span>{{ course.progress }}%</span>
         </div>
-        <app-button size="sm" [fullWidth]="true">
+        <app-button
+          size="sm"
+          [fullWidth]="true"
+          [ariaLabel]="(course.progress > 0 ? 'Continue' : 'Start course') + ' ' + course.title"
+        >
           {{ course.progress > 0 ? 'Continue' : 'Start course' }}
         </app-button>
       </li>
@@ -76,8 +80,12 @@
         <p class="ui-kit__text">{{ task.description }}</p>
         <p class="ui-kit__author">Author: {{ task.author }}</p>
         <div class="ui-kit__row">
-          <app-button size="sm" variant="success">Approve</app-button>
-          <app-button size="sm" variant="danger">Reject</app-button>
+          <app-button size="sm" variant="success" [ariaLabel]="'Approve ' + task.title">
+            Approve
+          </app-button>
+          <app-button size="sm" variant="danger" [ariaLabel]="'Reject ' + task.title">
+            Reject
+          </app-button>
         </div>
       </li>
     }

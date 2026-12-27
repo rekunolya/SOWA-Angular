@@ -35,6 +35,7 @@ describe('ButtonComponent', () => {
     expect(component.variant()).toBe('primary');
     expect(component.size()).toBe('md');
     expect(component.type()).toBe('button');
+    expect(component.ariaLabel()).toBeNull();
     expect(component.fullWidth()).toBe(false);
     expect(component.disabled()).toBe(false);
     expect(component.loading()).toBe(false);
@@ -59,6 +60,15 @@ describe('ButtonComponent', () => {
     expect(button.className).toContain('button--full-width');
     expect(button.type).toBe('submit');
     expect((fixture.nativeElement as HTMLElement).classList.contains('full-width')).toBe(true);
+  });
+
+  it('should apply a custom accessible name to the native button', () => {
+    fixture.componentRef.setInput('ariaLabel', 'Approve Angular Fundamentals');
+    fixture.detectChanges();
+
+    const button = fixture.nativeElement.querySelector('button') as HTMLButtonElement;
+
+    expect(button.getAttribute('aria-label')).toBe('Approve Angular Fundamentals');
   });
 
   it('should render projected leading, label, and trailing content', () => {
