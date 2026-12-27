@@ -1,6 +1,8 @@
 <app-header />
 <app-sidebar />
-<main class="layout__main">
-  <ng-content />
-</main>
-<app-footer [teamMembers]="teamMembers" />
+<div class="layout__content">
+  <main class="layout__main">
+    <ng-content />
+  </main>
+  <app-footer [teamMembers]="teamMembers" />
+</div>
